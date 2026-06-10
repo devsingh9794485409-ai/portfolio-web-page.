@@ -1,0 +1,51 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    color: aliceblue;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+
+}
+#main{
+    min-height: 100vh;
+    width: 100%;
+    background-color: rgb(31, 0, 58);
+    
+
+}
+
+#img img{
+    margin-top: 200px;
+    width: 375px;
+    filter: drop-shadow(0px 0px 25px rgba(178, 169, 190, 0.7));
+}
+.fa-square-instagram{
+    font-size: 40px;
+}
+.fa-linkedin{
+    font-size: 40px;
+}
+.fa-github{
+    font-size: 40px;
+}
+#items{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+}
+
+#progress{
+    padding-top: 5px;
+    padding-left: 500px;
+}
+
+button{
+    height: 30px;
+    width: 100px;
+    color: black;
+
+}
